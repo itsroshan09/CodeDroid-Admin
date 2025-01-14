@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF"
+    android:gravity="center">
+
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="20dp"
+        android:letterSpacing="0.1"
+        android:scaleX="1.5"
+        android:scaleY="1.5"
+        android:shadowColor="#3F51B5"
+        android:shadowDx="4"
+        android:shadowDy="4"
+        android:shadowRadius="3"
+        android:text="CodeDroid"
+        android:textAlignment="center"
+        android:textColor="#4A65FA"
+        android:textSize="40sp"
+        android:textStyle="bold|italic" />
+
+
+    <TextView
+        android:id="@+id/title2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/title"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:text="Your Android Code Guide: Click, Learn, Create!"
+        android:textColor="#6777CF"
+        android:textSize="18sp"
+        android:textStyle="italic" />
+
+    <!-- Child RelativeLayout -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/rel2"
+        android:layout_centerHorizontal="true"
+        android:text="Login"
+        android:textColor="#3F51B5"
+        android:textSize="30sp"
+        android:textStyle="bold|italic" />
+
+    <RelativeLayout
+        android:id="@+id/rel2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="40dp"
+
+        android:padding="20dp"
+
+        >
+
+
+        <!-- Login Title -->
+
+
+        <!-- Username EditText -->
+        <EditText
+            android:id="@+id/username"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+
+            android:ems="10"
+            android:hint="Username"
+            android:inputType="text"
+            android:textSize="18sp" />
+
+        <!-- Password EditText -->
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/username"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+
+            android:ems="10"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/eye"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@id/password"
+            android:layout_toRightOf="@id/password"
+            android:background="@null"
+            android:src="@drawable/eye1" />
+
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/login"
+            android:layout_width="127dp"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/password"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#3F51B5"
+            android:padding="8dp"
+            android:text="Login"
+            android:textSize="24sp" />
+
+
+    </RelativeLayout>
+
+    <!-- Warning Message TextView -->
+
+
+</RelativeLayout>

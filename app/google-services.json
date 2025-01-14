@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "767342054668",
+    "firebase_url": "https://codedroid-b7057-default-rtdb.firebaseio.com",
+    "project_id": "codedroid-b7057",
+    "storage_bucket": "codedroid-b7057.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767342054668:android:7a8e5fb257a10ef2070d29",
+        "android_client_info": {
+          "package_name": "com.dailylife.codedroidadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4EHzza5GM85hoYz4KQcd6h5_7L0G5ZPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767342054668:android:58d84d716531dd88070d29",
+        "android_client_info": {
+          "package_name": "com.dailylife.madcodesall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4EHzza5GM85hoYz4KQcd6h5_7L0G5ZPE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
